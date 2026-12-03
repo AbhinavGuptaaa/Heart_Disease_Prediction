@@ -7,6 +7,7 @@ scaler = joblib.load("heart_scaler.pkl")
 expected_columns = joblib.load("heart_columns.pkl")
 
 st.title("Heart Disease Prediction")
+st.caption("For educational purposes only. This model is not clinically validated and must not be used for medical diagnosis.")
 st.markdown("Provide the following details")
 
 age = st.slider("Age", 20, 100, 40)
