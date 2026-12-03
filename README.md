@@ -5,6 +5,14 @@
 ![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
+## Live Demo
+
+[![Launch Application](https://img.shields.io/badge/Launch%20Application-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://predictyourheartdisease.streamlit.app/)
+
+**Live Application:** https://predictyourheartdisease.streamlit.app/
+
+Experience the interactive Heart Disease Prediction application powered by Machine Learning and Streamlit.
+
 ## Project Overview
 
 Heart Disease Prediction is a machine learning-powered web application designed to classify the presence of heart disease based on clinical and physiological parameters.
